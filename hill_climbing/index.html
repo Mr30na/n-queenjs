@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body{
+        display: grid;
+        grid-template-columns: auto auto;
+      }
+      #board,#optimizeBoard {
+        display: grid;
+        grid-template-columns: repeat(8, 60px);
+        grid-template-rows: repeat(8, 60px);
+        width: 480px;
+        height: 480px;
+        gap: 0;
+        padding: 0;
+        margin: 0;
+      }
+      span{
+        font-weight: bold;
+        font-size: 40px;
+        display: block;
+      }
+      #board > button {
+        border: none;
+      }
+    </style>
+  </head>
+  <body onload="generateBoard('board',boardMatrix)">
+    <div>
+   <div id="board"></div>
+    <span class="board"></span>
+    <button onclick="optimize()">optimize</button>
+    </div>
+ 
+    <div>
+    <div id="optimizeBoard"></div>
+    <span class="optimizeBoard"></span>
+    </div>
+
+    
+    <script src="./logic.js" defer></script>
+    <script src="./ui.js" defer></script>
+  </body>
+</html>
